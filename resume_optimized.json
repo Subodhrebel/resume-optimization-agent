@@ -1,0 +1,18 @@
+{
+  "optimized_experience": [
+    {
+      "role": "Backend Systems Engineer",
+      "bullet_points": [
+        "Improved system performance of customer platform by implementing optimizations and refactoring codebase.",
+        "Collaborated with cross-functional teams to design, develop, and deploy scalable backend services.",
+        "Ensured high reliability and uptime through continuous monitoring and maintenance."
+      ]
+    }
+  ],
+  "optimized_skills": [
+    "Python",
+    "Distributed Systems",
+    "Cloud Infrastructure"
+  ],
+  "summary_suggestion": "Senior Backend Engineer with a proven track record of designing scalable backend services, improving system performance and reliability, and collaborating effectively across product and engineering teams. Expert in Python and distributed systems, with strong cloud infrastructure knowledge."
+}
